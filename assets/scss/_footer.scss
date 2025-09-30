@@ -1,0 +1,25 @@
+.footer {
+    background: linear-gradient(90deg, #720505, #510303);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.joystick {
+    font-size: 4rem;
+    text-align: center;
+    animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}

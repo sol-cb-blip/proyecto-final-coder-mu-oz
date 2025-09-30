@@ -1,0 +1,23 @@
+@use 'variables';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: variables.$color-bg; // antes: #222121
+    color: variables.$color-text; // antes: #dfdddd
+    line-height: 1.5;
+    padding-top: 140px;
+}
+
+.text-light {
+    color: variables.$color-text; // antes: #dfdddd
+}
+
+.text-danger {
+    color: variables.$color-danger; // antes: #ff0000
+}
